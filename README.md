@@ -65,6 +65,7 @@ More projects and documentation will be added as I continue learning and experim
 
 - **Certified Ethical Hacker (CEH v13)** – EC-Council
 - **Certified Penetration Tester (CPT)** – RedTeam Hacker Academy
+- - **BTF (Blue Team Fundamentals)** – Cyber Warfare
 - **SQL Injection Attacks** – EC-Council
 - **Introduction to Dark Web, Anonymity & Cryptocurrency** – EC-Council
 
