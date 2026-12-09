@@ -1,69 +1,94 @@
 # Hi 👋, I'm Abhinand Binoy
 
-### Cybersecurity Enthusiast | VAPT | Web Security | Security Operations
+### Cybersecurity | VAPT | Web Application Security | SOC
 
-I'm a cybersecurity professional focused on **Vulnerability Assessment & Penetration Testing (VAPT), Web Application Security, and Security Operations**.
+I'm an aspiring cybersecurity professional with a strong interest in **Vulnerability Assessment & Penetration Testing (VAPT), Web Application Security, and Security Operations (SOC).**
 
-I enjoy learning through hands-on labs, CTFs, security projects, and practical experimentation.
+I focus on developing practical cybersecurity skills through hands-on labs, CTF challenges, security research, and personal projects.
+
+- 🔐 Interested in identifying and understanding security vulnerabilities.
+- 🕸️ Practicing web application security and penetration testing.
+- 🛡️ Exploring SOC operations, SIEM, log analysis, and threat detection.
+- 💻 Building cybersecurity projects and experimenting with security tools.
+- 🎯 Continuously improving through hands-on learning.
 
 ---
 
 ## 🛡️ Areas of Interest
 
 - Web Application Security
-- Vulnerability Assessment & Penetration Testing
-- Security Operations (SOC)
+- Vulnerability Assessment & Penetration Testing (VAPT)
+- Security Operations & Incident Detection
 - Network Security
 - Linux Security
+- Vulnerability Research
 - Capture The Flag (CTF)
 
-## 🔧 Tools & Technologies
+## 🔧 Technical Skills
 
-**Security Tools:**  
-Nmap • Burp Suite • Metasploit • SQLmap • Gobuster • Dirsearch • Nikto • Hydra • John the Ripper
+**Security Tools**
 
-**Operating Systems:**  
-Kali Linux • Windows • Tails OS
+Nmap • Burp Suite • Metasploit • SQLmap • Gobuster • Dirsearch • Nikto • Hydra • John the Ripper • Nessus • Wireshark
 
-**Languages:**  
-Bash • Python • SQL • HTML • JavaScript
+**SIEM & Security Operations**
 
-**Security Platforms:**  
+Splunk Enterprise • SPL Fundamentals • Log Analysis • Alert Investigation • Security Monitoring • Incident Detection
+
+**Operating Systems**
+
+Kali Linux • Windows • Ubuntu • Tails OS
+
+**Programming & Scripting**
+
+Python • Bash • SQL • HTML • JavaScript
+
+**Security Platforms**
+
 TryHackMe • PortSwigger Web Security Academy • OWASP Juice Shop • DVWA
 
 ---
 
-## 🚀 Projects
+## 🚀 Projects & Practical Work
 
-- **KeyHunt** — Custom vulnerable Linux machine / CTF lab
-- **ESP32 Wi-Fi Security Project** — Wi-Fi scanning and security testing
-- **Web Security Labs** — Hands-on testing with PortSwigger, DVWA and OWASP Juice Shop
-- **Cybersecurity Portfolio** — Personal cybersecurity portfolio website
+| Project | Description |
+|---|---|
+| **KeyHunt** | Custom vulnerable Linux machine designed for cybersecurity practice and CTF challenges. |
+| **ESP32 Wi-Fi Security Project** | ESP32-based Wi-Fi scanning and security experimentation. |
+| **Web Application Security Labs** | Practical vulnerability testing using PortSwigger, DVWA, and OWASP Juice Shop. |
+| **Splunk SIEM Home Lab** | Hands-on log collection, indexing, SPL searches, and security monitoring using Splunk Enterprise. |
+
+More projects and documentation will be added as I continue learning and experimenting.
 
 ---
 
 ## 📜 Certifications
 
-- Certified Ethical Hacker (CEH) — EC-Council
-- Certified Penetration Tester (CPT) — RedTeam Hacker Academy
+- **Certified Ethical Hacker (CEH v13)** – EC-Council
+- **Certified Penetration Tester (CPT)** – RedTeam Hacker Academy
+- **SQL Injection Attacks** – EC-Council
+- **Introduction to Dark Web, Anonymity & Cryptocurrency** – EC-Council
 
----
+## 🏆 Achievements
+
+- Ranked in the **Top 5% globally on TryHackMe**.
+- Hands-on experience with practical cybersecurity labs and CTF challenges.
 
 ## 📚 Currently Learning
 
-- Bash Scripting
 - Python for Cybersecurity
-- SOC & SIEM
-- Web Application Security
+- Bash Scripting & Automation
+- SOC Operations & SIEM
+- Web Application Penetration Testing
+- Active Directory Security
 - Vulnerability Research
 
 ---
 
-## 🔗 Connect With Me
+## 🌐 Connect With Me
 
-🌐 [Portfolio](https://abhinandbinoy.github.io/portfolio/)  
-💼 [LinkedIn](https://linkedin.com/in/abhinandbinoy/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/abhinandbinoy/)
+- 🌐 [Portfolio](https://abhinandbinoy.github.io/portfolio/)
 
 ---
 
-⭐ Thanks for visiting my profile!
+*Learning by doing. Building, breaking, understanding, and securing.* 🔐
